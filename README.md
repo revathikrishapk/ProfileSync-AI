@@ -1,9 +1,9 @@
-# ProfileSync AI 🚀
+# ProfileSync AI 
 > A hybrid Chrome Extension and Python ML microservice that uses local semantic reranking to optimize professional profiles and align them with targeted job descriptions in real-time.
 
 ---
 
-## 💡 System Architecture & How It Works
+##  System Architecture & How It Works
 Instead of directly feeding raw, noisy web data into a Large Language Model (which causes hallucination and spikes API token costs), ProfileSync AI implements a **Two-Stage Information Retrieval (IR) Pipeline**:
 
 1. **Frontend Extraction:** The Chrome Extension uses the `activeTab` and `scripting` APIs to cleanly pull human-readable text straight from the browser tab's DOM structure.
@@ -12,14 +12,14 @@ Instead of directly feeding raw, noisy web data into a Large Language Model (whi
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - **Frontend:** JavaScript (Web Extensions API), HTML5, CSS3
 - **Backend:** Python, FastAPI, Uvicorn, NumPy
 - **Machine Learning / AI:** Sentence-Transformers (PyTorch backend), Google GenAI SDK
 
 ---
 
-## 🚀 Local Installation & Setup
+##  Local Installation & Setup
 
 ### 1. Backend Setup
 1. Clone this repository:
