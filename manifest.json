@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ProfileSync AI",
+  "version": "1.2",
+  "description": "Extracts profile data and syncs with job descriptions safely.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
